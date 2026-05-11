@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local data and outputs
+data/
+raw/
+staging/
+processed/
+outputs/
+logs/
+*.parquet
+*.feather
+*.pkl
+
+# Notebook
+.ipynb_checkpoints/
+

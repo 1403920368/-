@@ -1,0 +1,25 @@
+project_name: news-network-pipeline
+
+paths:
+  raw_dir: ./raw
+  staging_dir: ./staging
+  processed_dir: ./processed
+  output_dir: ./outputs
+
+input:
+  file_pattern: "*.xlsx"
+  sheet_name: null
+
+schema:
+  article_id: article_id
+  publish_time: publish_time
+  title: title
+  source: source
+  stock_code_field: stock_codes
+  company_name_field: company_names
+  body: body
+
+aggregation:
+  frequency: monthly
+  min_pair_count: 1
+
